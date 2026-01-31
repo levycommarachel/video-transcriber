@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Transcripts folder (user-generated content)
+transcripts/*.txt
+transcripts/*.mp4
+transcripts/*.wav
+
+# Keep the transcripts folder structure
+!transcripts/.gitkeep
+
+# Test videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+testvid.*
+
+# Temporary files
+*.wav
+*.tmp
+temp/
+tmp/
+
+# Whisper model cache
+~/.cache/whisper/
+
+# Logs
+*.log
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment variables
+.env
+.env.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Claude project files
+.claude/
